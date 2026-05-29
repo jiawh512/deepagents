@@ -461,8 +461,20 @@ def rebuild_case_id(*, file_attr: str, classname_attr: str, name_attr: str) -> s
     """Best-effort reconstruction of a pytest nodeid from JUnit fields."""
     if file_attr:
         return f"{file_attr}::{name_attr}"
+    if "tests." in classname_attr:
+        # Handle PYTHONPATH pollution: extract the tests. prefix and everything after
+        short_classname = "tests." + classname_attr.split("tests.", 1)[1]
+        # Last dot separates module path from class name
+        parts = short_classname.rsplit(".", 1)
+        module_path = parts[0].replace(".", "/")
+        class_name = parts[1] if len(parts) > 1 else ""
+        return f"{module_path}.py::{class_name}::{name_attr}"
     if classname_attr.startswith("tests."):
-        return f"{classname_attr.replace('.', '/')}.py::{name_attr}"
+        # Last dot separates module path from class name
+        parts = classname_attr.rsplit(".", 1)
+        module_path = parts[0].replace(".", "/")
+        class_name = parts[1] if len(parts) > 1 else ""
+        return f"{module_path}.py::{class_name}::{name_attr}"
     return name_attr
 
 

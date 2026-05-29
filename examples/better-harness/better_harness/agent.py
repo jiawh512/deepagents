@@ -192,6 +192,7 @@ def invoke_deepagents_proposer(
             filesystem_module = importlib.import_module("deepagents.backends")
             graph_module = importlib.import_module("deepagents.graph")
             messages_module = importlib.import_module("langchain_core.messages")
+            langchain_openai_module = importlib.import_module("langchain_openai")
         except ImportError as exc:  # pragma: no cover - real env only
             msg = (
                 "Could not import deepagents. Install the package or set "
@@ -203,8 +204,24 @@ def invoke_deepagents_proposer(
         create_deep_agent = graph_module.create_deep_agent
         human_message_cls = messages_module.HumanMessage
         backend = filesystem_backend_cls(root_dir=str(workspace.root), virtual_mode=True)
+
+        # Pre-configure ChatOpenAI for DeepSeek-compatible endpoints
+        # (avoids Responses API which DeepSeek does not support)
+        model_spec = experiment.better_agent_model
+        if model_spec.startswith("openai:") and os.environ.get("OPENAI_API_BASE", "").startswith("https://api.deepseek"):
+            ChatOpenAI = langchain_openai_module.ChatOpenAI
+            llm = ChatOpenAI(
+                model=model_spec.split(":", 1)[1],
+                api_key=os.environ.get("OPENAI_API_KEY"),
+                base_url=os.environ.get("OPENAI_API_BASE"),
+                extra_body={"thinking": {"type": "disabled"}},
+                use_responses_api=False,
+            )
+        else:
+            llm = model_spec
+
         agent = create_deep_agent(
-            model=experiment.better_agent_model,
+            model=llm,
             system_prompt=_compose_system_prompt(experiment),
             backend=backend,
         )
