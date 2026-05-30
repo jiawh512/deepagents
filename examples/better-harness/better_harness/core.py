@@ -65,6 +65,7 @@ class Experiment:
     workspace_root: Path
     model: str
     max_iterations: int
+    score_mode: str
     better_agent_model: str
     better_agent_max_turns: int
     better_agent_deepagents_root: Path | None
@@ -575,6 +576,7 @@ def load_experiment(path: str | Path, *, model_override: str | None = None) -> E
     workspace_root = _resolve_path(config_path, str(experiment["workspace_root"]))
     model = model_override or str(experiment.get("model", "default-model"))
     max_iterations = int(experiment.get("max_iterations", 3))
+    score_mode = str(experiment.get("score_mode", "count"))
 
     better_agent = raw.get("better_agent", {})
     better_agent_model = str(better_agent.get("model", model))
@@ -638,6 +640,7 @@ def load_experiment(path: str | Path, *, model_override: str | None = None) -> E
         workspace_root=workspace_root,
         model=model,
         max_iterations=max_iterations,
+        score_mode=score_mode,
         better_agent_model=better_agent_model,
         better_agent_max_turns=better_agent_max_turns,
         better_agent_deepagents_root=better_agent_deepagents_root,
@@ -660,6 +663,9 @@ def validate_experiment(experiment: Experiment) -> None:
         raise ValueError(msg)
     if experiment.max_iterations < 1:
         msg = "max_iterations must be at least 1"
+        raise ValueError(msg)
+    if experiment.score_mode not in ("count", "sum"):
+        msg = f"invalid score_mode {experiment.score_mode!r}; expected 'count' or 'sum'"
         raise ValueError(msg)
     if experiment.better_agent_max_turns < 1:
         msg = "better_agent.max_turns must be at least 1"
@@ -932,13 +938,19 @@ def run_experiment(
             layout=layout,
             reuse_existing=reuse_existing,
         )
-        current_combined = current_train.passed + current_holdout.passed
-        candidate_combined = train.passed + holdout.passed
+        if experiment.score_mode == "sum":
+            current_combined = sum(o.score for o in current_train.outcomes) + sum(o.score for o in current_holdout.outcomes)
+            candidate_combined = sum(o.score for o in train.outcomes) + sum(o.score for o in holdout.outcomes)
+            compare_label = "combined score"
+        else:
+            current_combined = current_train.passed + current_holdout.passed
+            candidate_combined = train.passed + holdout.passed
+            compare_label = "combined train + holdout pass count"
         accepted = candidate_combined > current_combined
         reason = (
-            "improved combined train + holdout pass count"
+            f"improved {compare_label}"
             if accepted
-            else "did not improve combined train + holdout pass count"
+            else f"did not improve {compare_label}"
         )
         candidate = CandidateEvaluation(
             variant=candidate_variant.key,

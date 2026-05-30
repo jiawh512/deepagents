@@ -1,0 +1,62 @@
+# Better-Harness experiment for Workspace-Bench (5 tasks)
+# Phase: optimize agent harness to improve rubric scores
+
+[experiment]
+name = "workspace-bench-5tasks"
+runner = "pytest"
+workspace_root = "/Users/zxc/deepagents/deepagents/workspace_bench_agent"
+model = "openai:deepseek-v4-flash"
+max_iterations = 3
+score_mode = "sum"
+
+[better_agent]
+model = "openai:deepseek-v4-flash"
+max_turns = 100
+
+[runner.pytest]
+project_root = "/Users/zxc/deepagents/deepagents/workspace_bench_agent"
+pytest_args = ["-q", "--tb=short"]
+uv_group = ""
+
+# ========== Editable Harness Surfaces ==========
+
+[surfaces.prompt]
+kind = "module_attr"
+target = "workspace_bench_agent.graph:BASE_PROMPT"
+filename = "prompt.txt"
+base_file = "/Users/zxc/deepagents/deepagents/workspace_bench_agent/graph.py"
+
+[surfaces.middleware_registration]
+kind = "workspace_file"
+target = "workspace_bench_agent/graph.py"
+filename = "graph.py"
+base_file = "/Users/zxc/deepagents/deepagents/workspace_bench_agent/graph.py"
+
+# ========== Eval Cases ==========
+
+# --- Train cases ---
+[[cases]]
+case_id = "tests/evals/test_task_100.py::test_task_100"
+split = "train"
+stratum = "workspace_bench"
+
+[[cases]]
+case_id = "tests/evals/test_task_102.py::test_task_102"
+split = "train"
+stratum = "workspace_bench"
+
+[[cases]]
+case_id = "tests/evals/test_task_115.py::test_task_115"
+split = "train"
+stratum = "workspace_bench"
+
+# --- Holdout cases ---
+[[cases]]
+case_id = "tests/evals/test_task_107.py::test_task_107"
+split = "holdout"
+stratum = "workspace_bench"
+
+[[cases]]
+case_id = "tests/evals/test_task_108.py::test_task_108"
+split = "holdout"
+stratum = "workspace_bench"
