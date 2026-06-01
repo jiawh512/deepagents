@@ -145,6 +145,7 @@ class PytestRunner:
                     cases=[case],
                     model=experiment.model,
                     artifacts_dir=case_dir,
+                    stderr=completed.stderr,
                 )[0]
 
                 if summary_path.exists():
@@ -157,6 +158,12 @@ class PytestRunner:
                     }
                     summary_path.write_text(json.dumps(summary_payload, indent=2) + "\n")
 
+                # Override score/status with actual judge correctness from summary.json
+                judge_score = float(summary_payload.get("correctness", case_outcome.score))
+                judge_passed = int(summary_payload.get("passed", 1 if case_outcome.passed else 0))
+                judge_total = int(summary_payload.get("total", 1))
+                judge_status = "passed" if judge_score >= 1.0 else "failed"
+
                 trace_refs = extract_trace_refs(
                     payload=summary_payload,
                     stdout=completed.stdout,
@@ -167,8 +174,8 @@ class PytestRunner:
                     case_id=case_outcome.case_id,
                     split=case_outcome.split,
                     stratum=case_outcome.stratum,
-                    status=case_outcome.status,
-                    score=case_outcome.score,
+                    status=judge_status,
+                    score=judge_score,
                     duration_s=case_outcome.duration_s,
                     failure_message=case_outcome.failure_message,
                     artifacts_dir=str(case_dir),
@@ -180,12 +187,13 @@ class PytestRunner:
         (split_dir / "stderr.log").write_text("\n\n".join(split_stderr))
         passed = sum(1 for outcome in outcomes if outcome.passed)
         total = len(outcomes)
+        total_score = sum(outcome.score for outcome in outcomes)
         summary_payload = {
             "passed": passed,
             "failed": sum(1 for outcome in outcomes if outcome.status == "failed"),
             "skipped": sum(1 for outcome in outcomes if outcome.status == "skipped"),
             "total": total,
-            "correctness": 0.0 if total == 0 else passed / total,
+            "correctness": 0.0 if total == 0 else total_score / total,
         }
         (split_dir / "summary.json").write_text(json.dumps(summary_payload, indent=2) + "\n")
 
@@ -195,7 +203,7 @@ class PytestRunner:
             model=experiment.model,
             passed=passed,
             total=total,
-            score=float(passed),
+            score=total_score,
             returncode=max(returncodes) if returncodes else 0,
             run_dir=str(split_dir),
             outcomes=tuple(outcomes),
@@ -207,7 +215,7 @@ class PytestRunner:
         env = os.environ.copy()
         env[VARIANT_ENV] = str(variant_path)
         env["PYTHONPATH"] = prepend_pythonpath(
-            [runtime_dir, self.repo_root, experiment.workspace_root],
+            [runtime_dir, self.repo_root, experiment.workspace_root, experiment.workspace_root.parent],
             env.get("PYTHONPATH"),
         )
         env.setdefault("LANGSMITH_TEST_SUITE", f"better-harness-{experiment.name}")
@@ -405,8 +413,27 @@ def parse_pytest_outcomes(
     cases: list[EvalCase],
     model: str,
     artifacts_dir: Path,
+    stderr: str | None = None,
 ) -> list[CaseOutcome]:
     """Parse JUnit results for configured cases."""
+    if not junit_path.exists():
+        failure_message = "junit.xml not generated"
+        if stderr:
+            failure_message += f"; stderr:\n{stderr}"
+        return [
+            CaseOutcome(
+                case_id=case.render(model=model),
+                split=case.split,
+                stratum=case.stratum,
+                status="missing",
+                score=0.0,
+                duration_s=0.0,
+                failure_message=failure_message,
+                artifacts_dir=str(artifacts_dir),
+            )
+            for case in cases
+        ]
+
     root = ET.fromstring(junit_path.read_text())
     configured = {case.render(model=model): case for case in cases}
     outcomes: dict[str, CaseOutcome] = {}
@@ -464,17 +491,23 @@ def rebuild_case_id(*, file_attr: str, classname_attr: str, name_attr: str) -> s
     if "tests." in classname_attr:
         # Handle PYTHONPATH pollution: extract the tests. prefix and everything after
         short_classname = "tests." + classname_attr.split("tests.", 1)[1]
+        parts = short_classname.split(".")
+        # If the last part is a test function name (starts with test_), there is no class
+        if parts[-1].startswith("test_"):
+            module_path = "/".join(parts) + ".py"
+            return f"{module_path}::{name_attr}"
         # Last dot separates module path from class name
-        parts = short_classname.rsplit(".", 1)
-        module_path = parts[0].replace(".", "/")
-        class_name = parts[1] if len(parts) > 1 else ""
-        return f"{module_path}.py::{class_name}::{name_attr}"
+        module_path = "/".join(parts[:-1]) + ".py"
+        class_name = parts[-1]
+        return f"{module_path}::{class_name}::{name_attr}"
     if classname_attr.startswith("tests."):
-        # Last dot separates module path from class name
-        parts = classname_attr.rsplit(".", 1)
-        module_path = parts[0].replace(".", "/")
-        class_name = parts[1] if len(parts) > 1 else ""
-        return f"{module_path}.py::{class_name}::{name_attr}"
+        parts = classname_attr.split(".")
+        if parts[-1].startswith("test_"):
+            module_path = "/".join(parts) + ".py"
+            return f"{module_path}::{name_attr}"
+        module_path = "/".join(parts[:-1]) + ".py"
+        class_name = parts[-1]
+        return f"{module_path}::{class_name}::{name_attr}"
     return name_attr
 
 

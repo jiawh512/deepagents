@@ -212,8 +212,8 @@ def invoke_deepagents_proposer(
             ChatOpenAI = langchain_openai_module.ChatOpenAI
             llm = ChatOpenAI(
                 model=model_spec.split(":", 1)[1],
-                api_key=os.environ.get("OPENAI_API_KEY"),
-                base_url=os.environ.get("OPENAI_API_BASE"),
+                api_key=os.environ.get("BETTER_AGENT_API_KEY", os.environ.get("OPENAI_API_KEY")),
+                base_url=os.environ.get("BETTER_AGENT_API_BASE", os.environ.get("OPENAI_API_BASE")),
                 extra_body={"thinking": {"type": "disabled"}},
                 use_responses_api=False,
             )
