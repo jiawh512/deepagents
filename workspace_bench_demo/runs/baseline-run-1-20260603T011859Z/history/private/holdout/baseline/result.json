@@ -1,0 +1,35 @@
+{
+  "correctness": 1.0,
+  "model": "openai:kimi-k2.6",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T011859Z/history/private/holdout/baseline/cases/tests-evals-test-task-107-py--test-task-107",
+      "case_id": "tests/evals/test_task_107.py::test_task_107",
+      "duration_s": 121.145,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T011859Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108",
+      "case_id": "tests/evals/test_task_108.py::test_task_108",
+      "duration_s": 145.698,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 2,
+  "returncode": 0,
+  "run_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T011859Z/history/private/holdout/baseline",
+  "score": 2.0,
+  "split": "holdout",
+  "total": 2,
+  "variant": "baseline"
+}

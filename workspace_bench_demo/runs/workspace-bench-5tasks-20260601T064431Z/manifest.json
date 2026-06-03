@@ -1,0 +1,10 @@
+{
+  "name": "workspace-bench-5tasks",
+  "runner": "pytest",
+  "workspace_root": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/workspace_bench_agent",
+  "model": "openai:deepseek-v4-flash",
+  "max_iterations": 3,
+  "better_agent_model": "openai:deepseek-v4-flash",
+  "better_agent_max_turns": 100,
+  "better_agent_deepagents_root": null
+}

@@ -1,0 +1,46 @@
+{
+  "correctness": 0.0,
+  "model": "openai:kimi-k2.6",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T060512Z/history/visible/train/baseline/cases/tests-evals-test-task-100-py--test-task-100",
+      "case_id": "tests/evals/test_task_100.py::test_task_100",
+      "duration_s": 0.0,
+      "failure_message": "tests/evals/test_task_100.py:7: in test_task_100\n    score, passed, total = run_task_eval(\"100\")\n                           ^^^^^^^^^^^^^^^^^^^^\nconftest.py:157: in run_task_eval\n    logger.info(\n    ^^^^^^\nE   NameError: name 'logger' is not defined",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T060512Z/history/visible/train/baseline/cases/tests-evals-test-task-102-py--test-task-102",
+      "case_id": "tests/evals/test_task_102.py::test_task_102",
+      "duration_s": 0.0,
+      "failure_message": "tests/evals/test_task_102.py:7: in test_task_102\n    score, passed, total = run_task_eval(\"102\")\n                           ^^^^^^^^^^^^^^^^^^^^\nconftest.py:157: in run_task_eval\n    logger.info(\n    ^^^^^^\nE   NameError: name 'logger' is not defined",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T060512Z/history/visible/train/baseline/cases/tests-evals-test-task-115-py--test-task-115",
+      "case_id": "tests/evals/test_task_115.py::test_task_115",
+      "duration_s": 0.0,
+      "failure_message": "tests/evals/test_task_115.py:7: in test_task_115\n    score, passed, total = run_task_eval(\"115\")\n                           ^^^^^^^^^^^^^^^^^^^^\nconftest.py:157: in run_task_eval\n    logger.info(\n    ^^^^^^\nE   NameError: name 'logger' is not defined",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 0,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-1-20260603T060512Z/history/visible/train/baseline",
+  "score": 0.0,
+  "split": "train",
+  "total": 3,
+  "variant": "baseline"
+}

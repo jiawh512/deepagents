@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+    "stratum": "tool_use",
+    "status": "failed",
+    "failure_message": "tests/evals/test_weather.py:20: in test_weather_query\n    assert \"sunny\" in output.lower() or \"25\" in output, f\"Expected weather info, got: {output}\"\nE   AssertionError: Expected weather info, got: I unfortunately don't have access to real-time web search or external APIs in this environment to check the current weather. \nE     \nE     To get the current weather in Beijing, you can:\nE     \nE     1. **Check** [weather.com](https://weather.com) or [accuweather.com](https://accuweather.com) and search \"Beijing, China\"\nE     2. **Use a voice assistant** like Siri or Google Assistant\nE     3. **Check a weather app** on your phone\nE     \nE     If you give me access to a web search or weather API, I'd be happy to look it up for you!\nE   assert ('sunny' in \"i unfortunately don't have access to real-time web search or external apis in this environment to check the current w...ather app** on your phone\\n\\nif you give me access to a web search or weather api, i'd be happy to look it up for you!\" or '25' in \"I unfortunately don't have access to real-time web search or external APIs in this environment to check the current w...ather app** on your phone\\n\\nIf you give me access to a web search or weather API, I'd be happy to look it up for you!\")\nE    +  where \"i unfortunately don't have access to real-time web search or external apis in this environment to check the current w...ather app** on your phone\\n\\nif you give me access to a web search or weather api, i'd be happy to look it up for you!\" = <built-in method lower of str object at 0xbb5cdd500>()\nE    +    where <built-in method lower of str object at 0xbb5cdd500> = \"I unfortunately don't have access to real-time web search or external APIs in this environment to check the current w...ather app** on your phone\\n\\nIf you give me access to a web search or weather API, I'd be happy to look it up for you!\".lower"
+  },
+  {
+    "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+    "stratum": "tool_use",
+    "status": "failed",
+    "failure_message": "tests/evals/test_file_ops.py:26: in test_write_and_read_file\n    assert os.path.exists(filepath), \"File should be created\"\nE   AssertionError: File should be created\nE   assert False\nE    +  where False = <function exists at 0x1006e6090>('/tmp/claude-501/tmp9acda27b/test.txt')\nE    +    where <function exists at 0x1006e6090> = <module 'posixpath' (frozen)>.exists\nE    +      where <module 'posixpath' (frozen)> = os.path"
+  }
+]

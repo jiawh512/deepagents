@@ -1,0 +1,22 @@
+{
+  "middleware_impl": {
+    "file": "current/middleware.py",
+    "kind": "workspace_file",
+    "target": "my_agent/middleware.py"
+  },
+  "middleware_registration": {
+    "file": "current/graph.py",
+    "kind": "workspace_file",
+    "target": "my_agent/graph.py"
+  },
+  "prompt": {
+    "file": "current/prompt.txt",
+    "kind": "module_attr",
+    "target": "my_agent.graph:BASE_PROMPT"
+  },
+  "tools": {
+    "file": "current/tools.py",
+    "kind": "workspace_file",
+    "target": "my_agent/tools.py"
+  }
+}

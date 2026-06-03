@@ -1,0 +1,65 @@
+[
+  {
+    "train": {
+      "correctness": 0.6666666666666666,
+      "passed": 2,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 1.0,
+        "tests/evals/test_task_102.py::test_task_102": 1.0,
+        "tests/evals/test_task_115.py::test_task_115": 0.8888888888888888
+      }
+    },
+    "holdout": {
+      "correctness": 1.0,
+      "passed": 2,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 1.0,
+        "tests/evals/test_task_108.py::test_task_108": 1.0
+      }
+    }
+  },
+  {
+    "train": {
+      "correctness": 0.3333333333333333,
+      "passed": 1,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 1.0,
+        "tests/evals/test_task_102.py::test_task_102": 0.625,
+        "tests/evals/test_task_115.py::test_task_115": 0.8888888888888888
+      }
+    },
+    "holdout": {
+      "correctness": 0.5,
+      "passed": 1,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 1.0,
+        "tests/evals/test_task_108.py::test_task_108": 0.7142857142857143
+      }
+    }
+  },
+  {
+    "train": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 0.0,
+        "tests/evals/test_task_102.py::test_task_102": 0.875,
+        "tests/evals/test_task_115.py::test_task_115": 0.8888888888888888
+      }
+    },
+    "holdout": {
+      "correctness": 1.0,
+      "passed": 2,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 1.0,
+        "tests/evals/test_task_108.py::test_task_108": 1.0
+      }
+    }
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "correctness": 0.5,
+  "model": "openai:deepseek-v4-flash",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-basic-addition",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_basic_addition",
+      "duration_s": 2.275,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-complex-expression",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_complex_expression",
+      "duration_s": 5.451,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/baseline/cases/tests-evals-test-weather-py--TestWeather--test-weather-query",
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+      "duration_s": 11.946,
+      "failure_message": "tests/evals/test_weather.py:20: in test_weather_query\n    assert \"sunny\" in output.lower() or \"25\" in output, f\"Expected weather info, got: {output}\"\nE   AssertionError: Expected weather info, got: I unfortunately don't have access to real-time web search or external APIs in this environment to check the current weather. \nE     \nE     To get the current weather in Beijing, you can:\nE     \nE     1. **Check** [weather.com](https://weather.com) or [accuweather.com](https://accuweather.com) and search \"Beijing, China\"\nE     2. **Use a voice assistant** like Siri or Google Assistant\nE     3. **Check a weather app** on your phone\nE     \nE     If you give me access to a web search or weather API, I'd be happy to look it up for you!\nE   assert ('sunny' in \"i unfortunately don't have access to real-time web search or external apis in this environment to check the current w...ather app** on your phone\\n\\nif you give me access to a web search or weather api, i'd be happy to look it up for you!\" or '25' in \"I unfortunately don't have access to real-time web search or external APIs in this environment to check the current w...ather app** on your phone\\n\\nIf you give me access to a web search or weather API, I'd be happy to look it up for you!\")\nE    +  where \"i unfortunately don't have access to real-time web search or external apis in this environment to check the current w...ather app** on your phone\\n\\nif you give me access to a web search or weather api, i'd be happy to look it up for you!\" = <built-in method lower of str object at 0xbb5cdd500>()\nE    +    where <built-in method lower of str object at 0xbb5cdd500> = \"I unfortunately don't have access to real-time web search or external APIs in this environment to check the current w...ather app** on your phone\\n\\nIf you give me access to a web search or weather API, I'd be happy to look it up for you!\".lower",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "tool_use",
+      "trace_ref": "https://accuweather.com)"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file",
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+      "duration_s": 5.573,
+      "failure_message": "tests/evals/test_file_ops.py:26: in test_write_and_read_file\n    assert os.path.exists(filepath), \"File should be created\"\nE   AssertionError: File should be created\nE   assert False\nE    +  where False = <function exists at 0x1006e6090>('/tmp/claude-501/tmp9acda27b/test.txt')\nE    +    where <function exists at 0x1006e6090> = <module 'posixpath' (frozen)>.exists\nE    +      where <module 'posixpath' (frozen)> = os.path",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "tool_use",
+      "trace_ref": "https://api.deepseek.com/chat/completions"
+    }
+  ],
+  "passed": 2,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/baseline",
+  "score": 2.0,
+  "split": "train",
+  "total": 4,
+  "variant": "baseline"
+}

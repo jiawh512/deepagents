@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="3.886" timestamp="2026-05-29T16:25:06.772275+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_calculator.TestCalculator" name="test_multiplication" time="3.874" /></testsuite></testsuites>

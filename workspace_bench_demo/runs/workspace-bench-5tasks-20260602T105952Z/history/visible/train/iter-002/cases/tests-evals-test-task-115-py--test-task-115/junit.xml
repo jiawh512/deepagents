@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="124.051" timestamp="2026-06-02T19:58:07.912417+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_115" name="test_task_115" time="123.920"><failure message="assert 0.8333333333333334 &gt;= 1.0">tests/evals/test_task_115.py:8: in test_task_115
+    assert score &gt;= 1.0
+E   assert 0.8333333333333334 &gt;= 1.0</failure></testcase></testsuite></testsuites>

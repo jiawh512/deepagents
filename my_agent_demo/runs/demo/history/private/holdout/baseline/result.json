@@ -1,0 +1,57 @@
+{
+  "correctness": 1.0,
+  "model": "deepseek/deepseek-v4-flash",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_division",
+      "duration_s": 3.633,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-multiplication",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_multiplication",
+      "duration_s": 3.874,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/private/holdout/baseline/cases/tests-evals-test-weather-py--TestWeather--test-weather-shanghai",
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_shanghai",
+      "duration_s": 3.775,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/private/holdout/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-read-existing-file",
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_read_existing_file",
+      "duration_s": 3.945,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 4,
+  "returncode": 0,
+  "run_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/private/holdout/baseline",
+  "score": 4.0,
+  "split": "holdout",
+  "total": 4,
+  "variant": "baseline"
+}

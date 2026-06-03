@@ -1,0 +1,38 @@
+{
+  "holdout": [
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_division",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_multiplication",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_shanghai",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_read_existing_file",
+      "stratum": "tool_use"
+    }
+  ],
+  "train": [
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_basic_addition",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_complex_expression",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+      "stratum": "tool_use"
+    },
+    {
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+      "stratum": "tool_use"
+    }
+  ]
+}

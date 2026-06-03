@@ -1,0 +1,57 @@
+{
+  "correctness": 0.75,
+  "model": "openai:deepseek-v4-flash",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_division",
+      "duration_s": 2.344,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-multiplication",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_multiplication",
+      "duration_s": 1.948,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-weather-py--TestWeather--test-weather-shanghai",
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_shanghai",
+      "duration_s": 16.45,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "holdout",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-read-existing-file",
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_read_existing_file",
+      "duration_s": 6.391,
+      "failure_message": "tests/evals/test_file_ops.py:42: in test_read_existing_file\n    assert \"42\" in output, f\"Expected 42 in output, got: {output}\"\nE   AssertionError: Expected 42 in output, got: The directory `/tmp/claude-501/tmpooq939q9` exists but is empty. There is no file there to read.\nE   assert '42' in 'The directory `/tmp/claude-501/tmpooq939q9` exists but is empty. There is no file there to read.'",
+      "score": 0.0,
+      "split": "holdout",
+      "status": "failed",
+      "stratum": "tool_use",
+      "trace_ref": "https://api.deepseek.com/chat/completions"
+    }
+  ],
+  "passed": 3,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline",
+  "score": 3.0,
+  "split": "holdout",
+  "total": 4,
+  "variant": "baseline"
+}

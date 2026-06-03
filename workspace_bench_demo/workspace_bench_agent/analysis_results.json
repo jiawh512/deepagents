@@ -1,0 +1,180 @@
+{
+  "cat_region": {
+    "Furniture|Central": {
+      "sales": 163797.16,
+      "profit": -2871.05,
+      "orders": 403,
+      "margin": -1.75
+    },
+    "Furniture|East": {
+      "sales": 208291.2,
+      "profit": 3046.17,
+      "orders": 488,
+      "margin": 1.46
+    },
+    "Furniture|South": {
+      "sales": 117298.68,
+      "profit": 6771.21,
+      "orders": 278,
+      "margin": 5.77
+    },
+    "Furniture|West": {
+      "sales": 252612.74,
+      "profit": 11504.95,
+      "orders": 595,
+      "margin": 4.55
+    },
+    "Office Supplies|Central": {
+      "sales": 167026.42,
+      "profit": 8879.98,
+      "orders": 880,
+      "margin": 5.32
+    },
+    "Office Supplies|East": {
+      "sales": 205516.05,
+      "profit": 41014.58,
+      "orders": 1074,
+      "margin": 19.96
+    },
+    "Office Supplies|South": {
+      "sales": 125651.31,
+      "profit": 19986.39,
+      "orders": 619,
+      "margin": 15.91
+    },
+    "Office Supplies|West": {
+      "sales": 220853.25,
+      "profit": 52609.85,
+      "orders": 1169,
+      "margin": 23.82
+    },
+    "Technology|Central": {
+      "sales": 170416.31,
+      "profit": 33697.43,
+      "orders": 356,
+      "margin": 19.77
+    },
+    "Technology|East": {
+      "sales": 264973.98,
+      "profit": 47462.04,
+      "orders": 443,
+      "margin": 17.91
+    },
+    "Technology|South": {
+      "sales": 148771.91,
+      "profit": 19991.83,
+      "orders": 255,
+      "margin": 13.44
+    },
+    "Technology|West": {
+      "sales": 251991.83,
+      "profit": 44303.65,
+      "orders": 490,
+      "margin": 17.58
+    }
+  },
+  "cat_seg": {
+    "Furniture|Consumer": {
+      "sales": 391049.31,
+      "profit": 6991.08,
+      "orders": 917,
+      "margin": 1.79
+    },
+    "Furniture|Corporate": {
+      "sales": 229019.79,
+      "profit": 7584.82,
+      "orders": 540,
+      "margin": 3.31
+    },
+    "Furniture|Home Office": {
+      "sales": 121930.7,
+      "profit": 3875.38,
+      "orders": 307,
+      "margin": 3.18
+    },
+    "Office Supplies|Consumer": {
+      "sales": 363952.14,
+      "profit": 56330.32,
+      "orders": 1922,
+      "margin": 15.48
+    },
+    "Office Supplies|Corporate": {
+      "sales": 230676.46,
+      "profit": 40227.32,
+      "orders": 1142,
+      "margin": 17.44
+    },
+    "Office Supplies|Home Office": {
+      "sales": 124418.43,
+      "profit": 25933.16,
+      "orders": 678,
+      "margin": 20.84
+    },
+    "Technology|Consumer": {
+      "sales": 406399.9,
+      "profit": 70797.81,
+      "orders": 809,
+      "margin": 17.42
+    },
+    "Technology|Corporate": {
+      "sales": 246450.12,
+      "profit": 44167.0,
+      "orders": 454,
+      "margin": 17.92
+    },
+    "Technology|Home Office": {
+      "sales": 183304.02,
+      "profit": 30490.14,
+      "orders": 281,
+      "margin": 16.63
+    }
+  },
+  "cat_margins": {
+    "Furniture": {
+      "sales": 741999.8,
+      "profit": 18451.27,
+      "margin": 2.49
+    },
+    "Office Supplies": {
+      "sales": 719047.03,
+      "profit": 122490.8,
+      "margin": 17.04
+    },
+    "Technology": {
+      "sales": 836154.03,
+      "profit": 145454.95,
+      "margin": 17.4
+    }
+  },
+  "high_discount": {
+    "total_sales": 123147.278,
+    "total_profit": -97065.4794,
+    "order_count": 729,
+    "line_count": 922,
+    "loss_count": 922,
+    "gain_count": 0,
+    "by_category": {
+      "Furniture": {
+        "sales": 30087.552000000007,
+        "profit": -22710.79360000001,
+        "count": 207
+      },
+      "Office Supplies": {
+        "sales": 39523.14700000008,
+        "profit": -47140.137599999915,
+        "count": 680
+      },
+      "Technology": {
+        "sales": 53536.579,
+        "profit": -27214.5482,
+        "count": 35
+      }
+    }
+  },
+  "lowest_margin_cat": "Furniture",
+  "lowest_margin_val": 2.49,
+  "highest_margin_cat": "Technology",
+  "highest_margin_val": 17.4,
+  "hd_is_loss": true,
+  "hd_loss_amount": 97065.48
+}

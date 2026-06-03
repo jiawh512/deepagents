@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "tests/evals/test_calculator.py::TestCalculator::test_basic_addition",
+    "stratum": "tool_use",
+    "status": "missing",
+    "failure_message": "case missing from junit.xml"
+  },
+  {
+    "case_id": "tests/evals/test_calculator.py::TestCalculator::test_complex_expression",
+    "stratum": "tool_use",
+    "status": "missing",
+    "failure_message": "case missing from junit.xml"
+  },
+  {
+    "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+    "stratum": "tool_use",
+    "status": "missing",
+    "failure_message": "case missing from junit.xml"
+  },
+  {
+    "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+    "stratum": "tool_use",
+    "status": "missing",
+    "failure_message": "case missing from junit.xml"
+  }
+]

@@ -1,0 +1,57 @@
+{
+  "correctness": 1.0,
+  "model": "openai:deepseek-v4-flash",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/iter-001/cases/tests-evals-test-calculator-py--TestCalculator--test-basic-addition",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_basic_addition",
+      "duration_s": 3.62,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/iter-001/cases/tests-evals-test-calculator-py--TestCalculator--test-complex-expression",
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_complex_expression",
+      "duration_s": 3.592,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/iter-001/cases/tests-evals-test-weather-py--TestWeather--test-weather-query",
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+      "duration_s": 3.972,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/iter-001/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file",
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+      "duration_s": 3.904,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "tool_use",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 4,
+  "returncode": 0,
+  "run_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/visible/train/iter-001",
+  "score": 4.0,
+  "split": "train",
+  "total": 4,
+  "variant": "iter-001"
+}

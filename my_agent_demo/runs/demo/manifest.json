@@ -1,0 +1,10 @@
+{
+  "name": "demo-agent-harness",
+  "runner": "pytest",
+  "workspace_root": "/Users/zxc/deepagents/deepagents/my_agent_demo",
+  "model": "deepseek/deepseek-v4-flash",
+  "max_iterations": 3,
+  "better_agent_model": "deepseek/deepseek-v4-flash",
+  "better_agent_max_turns": 40,
+  "better_agent_deepagents_root": null
+}

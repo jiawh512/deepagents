@@ -1,0 +1,8 @@
+{
+  "taskDir": "/tmp/wb_task_100",
+  "agentKind": "unknown",
+  "createdAt": "2026-06-02T12:32:02.000750+00:00",
+  "nodes": [],
+  "edges": [],
+  "evalModel": "deepseek-v4-pro"
+}

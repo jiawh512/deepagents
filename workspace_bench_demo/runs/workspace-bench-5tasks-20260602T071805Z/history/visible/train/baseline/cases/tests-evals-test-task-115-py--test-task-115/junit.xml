@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="29.625" timestamp="2026-06-02T15:19:26.592813+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_115" name="test_task_115" time="29.278"><failure message="openai.APITimeoutError: Request timed out.&#10;During task with name 'model' and id '4f608b68-ab73-1ea8-5160-3356f5fb92c8'">.venv/lib/python3.14/site-packages/httpx/_transports/default.py:101: in map_httpcore_exceptions
+    yield
+.venv/lib/python3.14/site-packages/httpx/_transports/default.py:250: in handle_request
+    resp = self._pool.handle_request(req)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py:256: in handle_request
+    raise exc from None
+.venv/lib/python3.14/site-packages/httpcore/_sync/connection_pool.py:236: in handle_request
+    response = connection.handle_request(
+.venv/lib/python3.14/site-packages/httpcore/_sync/http_proxy.py:316: in handle_request
+    stream = stream.start_tls(**kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpcore/_sync/http11.py:376: in start_tls
+    return self._stream.start_tls(ssl_context, server_hostname, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpcore/_backends/sync.py:154: in start_tls
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+/Users/zxc/.local/share/uv/python/cpython-3.14.4-macos-aarch64-none/lib/python3.14/contextlib.py:162: in __exit__
+    self.gen.throw(value)
+.venv/lib/python3.14/site-packages/httpcore/_exceptions.py:14: in map_exceptions
+    raise to_exc(exc) from exc
+E   httpcore.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+.venv/lib/python3.14/site-packages/openai/_base_client.py:1037: in request
+    response = self._send_request(
+.venv/lib/python3.14/site-packages/openai/_client.py:440: in _send_request
+    return self._send_with_auth_retry(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_client.py:418: in _send_with_auth_retry
+    response = super()._send_request(request, stream=stream, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_base_client.py:964: in _send_request
+    return self._client.send(request, stream=stream, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:914: in send
+    response = self._send_handling_auth(
+.venv/lib/python3.14/site-packages/httpx/_client.py:942: in _send_handling_auth
+    response = self._send_handling_redirects(
+.venv/lib/python3.14/site-packages/httpx/_client.py:979: in _send_handling_redirects
+    response = self._send_single_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_client.py:1014: in _send_single_request
+    response = transport.handle_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/httpx/_transports/default.py:249: in handle_request
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+/Users/zxc/.local/share/uv/python/cpython-3.14.4-macos-aarch64-none/lib/python3.14/contextlib.py:162: in __exit__
+    self.gen.throw(value)
+.venv/lib/python3.14/site-packages/httpx/_transports/default.py:118: in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+E   httpx.ConnectTimeout: _ssl.c:1063: The handshake operation timed out
+
+The above exception was the direct cause of the following exception:
+tests/evals/test_task_115.py:7: in test_task_115
+    score, passed, total = run_task_eval("115")
+                           ^^^^^^^^^^^^^^^^^^^^
+conftest.py:162: in run_task_eval
+    result = agent.invoke({"messages": prompt})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:3880: in invoke
+    for chunk in self.stream(
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:2936: in stream
+    for _ in runner.tick(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_runner.py:207: in tick
+    run_with_retry(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_retry.py:585: in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:684: in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:426: in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1333: in model_node
+    result = wrap_model_call_handler(request, _execute_model_sync)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/middleware/todo.py:256: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/filesystem.py:1667: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/subagents.py:761: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/summarization.py:965: in wrap_model_call
+    return handler(request.override(messages=truncated_messages))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_anthropic/middleware/prompt_caching.py:165: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1302: in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/runnables/base.py:5881: in invoke
+    return self.bound.invoke(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:474: in invoke
+    self.generate_prompt(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1823: in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1630: in generate
+    self._generate_with_cache(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1970: in _generate_with_cache
+    result = self._generate(
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1667: in _generate
+    _handle_openai_api_error(e)
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1662: in _generate
+    raw_response = self.client.with_raw_response.create(**payload)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_legacy_response.py:367: in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_utils/_utils.py:298: in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py:1215: in create
+    return self._post(
+.venv/lib/python3.14/site-packages/openai/_base_client.py:1332: in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_base_client.py:1055: in request
+    raise APITimeoutError(request=request) from err
+E   openai.APITimeoutError: Request timed out.
+E   During task with name 'model' and id '4f608b68-ab73-1ea8-5160-3356f5fb92c8'</failure></testcase></testsuite></testsuites>

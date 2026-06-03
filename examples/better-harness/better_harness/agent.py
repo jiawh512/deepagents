@@ -15,6 +15,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
 
+import httpx
+
 from better_harness.core import Experiment, Proposal, RunLayout, SplitResult, Variant
 from better_harness.patching import build_variant, prepend_pythonpath
 
@@ -205,15 +207,23 @@ def invoke_deepagents_proposer(
         human_message_cls = messages_module.HumanMessage
         backend = filesystem_backend_cls(root_dir=str(workspace.root), virtual_mode=True)
 
-        # Pre-configure ChatOpenAI for DeepSeek-compatible endpoints
-        # (avoids Responses API which DeepSeek does not support)
+        # Pre-configure ChatOpenAI for OpenAI-compatible endpoints
+        # (avoids Responses API which DeepSeek/Moonshot do not support)
         model_spec = experiment.better_agent_model
-        if model_spec.startswith("openai:") and os.environ.get("OPENAI_API_BASE", "").startswith("https://api.deepseek"):
+        if model_spec.startswith("openai:"):
             ChatOpenAI = langchain_openai_module.ChatOpenAI
             llm = ChatOpenAI(
                 model=model_spec.split(":", 1)[1],
                 api_key=os.environ.get("BETTER_AGENT_API_KEY", os.environ.get("OPENAI_API_KEY")),
                 base_url=os.environ.get("BETTER_AGENT_API_BASE", os.environ.get("OPENAI_API_BASE")),
+                timeout=httpx.Timeout(
+                    connect=5.0,
+                    read=30.0,
+                    write=10.0,
+                    pool=5.0,
+                ),
+                max_retries=5,
+                streaming=True,
                 extra_body={"thinking": {"type": "disabled"}},
                 use_responses_api=False,
             )

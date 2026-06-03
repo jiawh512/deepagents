@@ -1,0 +1,35 @@
+{
+  "correctness": 0.0,
+  "model": "openai:kimi-k2.6",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-2-20260603T060517Z/history/private/holdout/baseline/cases/tests-evals-test-task-107-py--test-task-107",
+      "case_id": "tests/evals/test_task_107.py::test_task_107",
+      "duration_s": 0.0,
+      "failure_message": "tests/evals/test_task_107.py:7: in test_task_107\n    score, passed, total = run_task_eval(\"107\")\n                           ^^^^^^^^^^^^^^^^^^^^\nconftest.py:157: in run_task_eval\n    logger.info(\n    ^^^^^^\nE   NameError: name 'logger' is not defined",
+      "score": 0.0,
+      "split": "holdout",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-2-20260603T060517Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108",
+      "case_id": "tests/evals/test_task_108.py::test_task_108",
+      "duration_s": 0.0,
+      "failure_message": "tests/evals/test_task_108.py:7: in test_task_108\n    score, passed, total = run_task_eval(\"108\")\n                           ^^^^^^^^^^^^^^^^^^^^\nconftest.py:157: in run_task_eval\n    logger.info(\n    ^^^^^^\nE   NameError: name 'logger' is not defined",
+      "score": 0.0,
+      "split": "holdout",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 0,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/baseline-run-2-20260603T060517Z/history/private/holdout/baseline",
+  "score": 0.0,
+  "split": "holdout",
+  "total": 2,
+  "variant": "baseline"
+}

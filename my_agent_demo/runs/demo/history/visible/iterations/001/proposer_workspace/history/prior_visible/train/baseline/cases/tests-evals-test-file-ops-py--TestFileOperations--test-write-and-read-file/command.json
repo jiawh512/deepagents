@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "uv",
+    "run",
+    "--project",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo",
+    "--group",
+    "test",
+    "pytest",
+    "-p",
+    "better_harness_plugin",
+    "--evals-report-file",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file/summary.json",
+    "--junitxml",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file/junit.xml",
+    "-q",
+    "--tb=short",
+    "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file"
+  ],
+  "cwd": "/Users/zxc/deepagents/deepagents/my_agent_demo",
+  "env": {
+    "BETTER_HARNESS_VARIANT_FILE": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/variants/baseline.json",
+    "LANGSMITH_TEST_SUITE": "better-harness-demo-agent-harness",
+    "PYTHONPATH": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/_runtime:/Users/zxc/deepagents/deepagents/my_agent_demo/.venv/lib/python3.14/site-packages:/Users/zxc/deepagents/deepagents/my_agent_demo"
+  },
+  "shell": "uv run --project /Users/zxc/deepagents/deepagents/my_agent_demo --group test pytest -p better_harness_plugin --evals-report-file /Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file/summary.json --junitxml /Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file/junit.xml -q --tb=short tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file"
+}

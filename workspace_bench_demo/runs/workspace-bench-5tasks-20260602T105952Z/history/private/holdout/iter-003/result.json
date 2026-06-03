@@ -1,0 +1,35 @@
+{
+  "correctness": 0.0,
+  "model": "openai:kimi-k2.6",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T105952Z/history/private/holdout/iter-003/cases/tests-evals-test-task-107-py--test-task-107",
+      "case_id": "tests/evals/test_task_107.py::test_task_107",
+      "duration_s": 352.044,
+      "failure_message": "tests/evals/test_task_107.py:8: in test_task_107\n    assert score >= 1.0\nE   assert 0.84 >= 1.0",
+      "score": 0.84,
+      "split": "holdout",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T105952Z/history/private/holdout/iter-003/cases/tests-evals-test-task-108-py--test-task-108",
+      "case_id": "tests/evals/test_task_108.py::test_task_108",
+      "duration_s": 202.36,
+      "failure_message": "tests/evals/test_task_108.py:8: in test_task_108\n    assert score >= 1.0\nE   assert 0.9047619047619048 >= 1.0",
+      "score": 0.9047619047619048,
+      "split": "holdout",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 0,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T105952Z/history/private/holdout/iter-003",
+  "score": 1.7447619047619047,
+  "split": "holdout",
+  "total": 2,
+  "variant": "iter-003"
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="2.668" timestamp="2026-06-02T10:21:58.842355+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_115" name="test_task_115" time="2.410"><failure message="AttributeError: 'Stream' object has no attribute 'model_dump'&#10;During task with name 'model' and id 'ee09456c-5e87-5d1e-8945-7b255d17c1be'">tests/evals/test_task_115.py:7: in test_task_115
+    score, passed, total = run_task_eval("115")
+                           ^^^^^^^^^^^^^^^^^^^^
+conftest.py:162: in run_task_eval
+    result = agent.invoke({"messages": prompt})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:3880: in invoke
+    for chunk in self.stream(
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:2936: in stream
+    for _ in runner.tick(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_runner.py:207: in tick
+    run_with_retry(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_retry.py:585: in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:684: in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:426: in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1333: in model_node
+    result = wrap_model_call_handler(request, _execute_model_sync)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/middleware/todo.py:256: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/filesystem.py:1667: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/subagents.py:761: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/summarization.py:965: in wrap_model_call
+    return handler(request.override(messages=truncated_messages))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_anthropic/middleware/prompt_caching.py:165: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1302: in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/runnables/base.py:5881: in invoke
+    return self.bound.invoke(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:474: in invoke
+    self.generate_prompt(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1823: in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1630: in generate
+    self._generate_with_cache(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1970: in _generate_with_cache
+    result = self._generate(
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1678: in _generate
+    return self._create_chat_result(response, generation_info)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1738: in _create_chat_result
+    else response.model_dump(
+         ^^^^^^^^^^^^^^^^^^^
+E   AttributeError: 'Stream' object has no attribute 'model_dump'
+E   During task with name 'model' and id 'ee09456c-5e87-5d1e-8945-7b255d17c1be'</failure></testcase></testsuite></testsuites>

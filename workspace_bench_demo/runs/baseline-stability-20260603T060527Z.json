@@ -1,0 +1,65 @@
+[
+  {
+    "train": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 0.0,
+        "tests/evals/test_task_102.py::test_task_102": 0.0,
+        "tests/evals/test_task_115.py::test_task_115": 0.0
+      }
+    },
+    "holdout": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 0.0,
+        "tests/evals/test_task_108.py::test_task_108": 0.0
+      }
+    }
+  },
+  {
+    "train": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 0.0,
+        "tests/evals/test_task_102.py::test_task_102": 0.0,
+        "tests/evals/test_task_115.py::test_task_115": 0.0
+      }
+    },
+    "holdout": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 0.0,
+        "tests/evals/test_task_108.py::test_task_108": 0.0
+      }
+    }
+  },
+  {
+    "train": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 3,
+      "scores": {
+        "tests/evals/test_task_100.py::test_task_100": 0.0,
+        "tests/evals/test_task_102.py::test_task_102": 0.0,
+        "tests/evals/test_task_115.py::test_task_115": 0.0
+      }
+    },
+    "holdout": {
+      "correctness": 0.0,
+      "passed": 0,
+      "total": 2,
+      "scores": {
+        "tests/evals/test_task_107.py::test_task_107": 0.0,
+        "tests/evals/test_task_108.py::test_task_108": 0.0
+      }
+    }
+  }
+]

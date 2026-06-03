@@ -1,0 +1,46 @@
+{
+  "correctness": 0.6666666666666666,
+  "model": "openai:deepseek-v4-flash",
+  "outcomes": [
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260601T064431Z/history/visible/train/baseline/cases/tests-evals-test-task-100-py--test-task-100",
+      "case_id": "tests/evals/test_task_100.py::test_task_100",
+      "duration_s": 84.079,
+      "failure_message": "tests/evals/test_task_100.py:10: in test_task_100\n    assert score >= 1.0\nE   assert 0.0 >= 1.0",
+      "score": 0.0,
+      "split": "train",
+      "status": "failed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260601T064431Z/history/visible/train/baseline/cases/tests-evals-test-task-102-py--test-task-102",
+      "case_id": "tests/evals/test_task_102.py::test_task_102",
+      "duration_s": 148.091,
+      "failure_message": "tests/evals/test_task_102.py:8: in test_task_102\n    assert score >= 1.0\nE   assert 0.875 >= 1.0",
+      "score": 0.875,
+      "split": "train",
+      "status": "passed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260601T064431Z/history/visible/train/baseline/cases/tests-evals-test-task-115-py--test-task-115",
+      "case_id": "tests/evals/test_task_115.py::test_task_115",
+      "duration_s": 72.217,
+      "failure_message": null,
+      "score": 1.0,
+      "split": "train",
+      "status": "passed",
+      "stratum": "workspace_bench",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ],
+  "passed": 2,
+  "returncode": 1,
+  "run_dir": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260601T064431Z/history/visible/train/baseline",
+  "score": 1.875,
+  "split": "train",
+  "total": 3,
+  "variant": "baseline"
+}

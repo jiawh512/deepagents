@@ -1,0 +1,57 @@
+{
+  "split": "train",
+  "variant": "baseline",
+  "model": "openai:deepseek-v4-flash",
+  "passed": 0,
+  "total": 4,
+  "score": 0.0,
+  "correctness": 0.0,
+  "returncode": 0,
+  "run_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline",
+  "outcomes": [
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_basic_addition",
+      "split": "train",
+      "stratum": "tool_use",
+      "status": "missing",
+      "score": 0.0,
+      "duration_s": 0.0,
+      "failure_message": "case missing from junit.xml",
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-basic-addition",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "case_id": "tests/evals/test_calculator.py::TestCalculator::test_complex_expression",
+      "split": "train",
+      "stratum": "tool_use",
+      "status": "missing",
+      "score": 0.0,
+      "duration_s": 0.0,
+      "failure_message": "case missing from junit.xml",
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-complex-expression",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "case_id": "tests/evals/test_weather.py::TestWeather::test_weather_query",
+      "split": "train",
+      "stratum": "tool_use",
+      "status": "missing",
+      "score": 0.0,
+      "duration_s": 0.0,
+      "failure_message": "case missing from junit.xml",
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-weather-py--TestWeather--test-weather-query",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    },
+    {
+      "case_id": "tests/evals/test_file_ops.py::TestFileOperations::test_write_and_read_file",
+      "split": "train",
+      "stratum": "tool_use",
+      "status": "missing",
+      "score": 0.0,
+      "duration_s": 0.0,
+      "failure_message": "case missing from junit.xml",
+      "artifacts_dir": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo/history/visible/train/baseline/cases/tests-evals-test-file-ops-py--TestFileOperations--test-write-and-read-file",
+      "trace_ref": "https://docs.pytest.org/en/stable/how-to/capture-warnings.html"
+    }
+  ]
+}

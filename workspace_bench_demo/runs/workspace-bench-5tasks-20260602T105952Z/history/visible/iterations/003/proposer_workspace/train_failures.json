@@ -1,0 +1,8 @@
+[
+  {
+    "case_id": "tests/evals/test_task_115.py::test_task_115",
+    "stratum": "workspace_bench",
+    "status": "failed",
+    "failure_message": "tests/evals/test_task_115.py:8: in test_task_115\n    assert score >= 1.0\nE   assert 0.8888888888888888 >= 1.0"
+  }
+]

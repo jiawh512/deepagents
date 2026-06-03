@@ -1,0 +1,27 @@
+{
+  "argv": [
+    "uv",
+    "run",
+    "--project",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo",
+    "--group",
+    "test",
+    "pytest",
+    "-p",
+    "better_harness_plugin",
+    "--evals-report-file",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division/summary.json",
+    "--junitxml",
+    "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division/junit.xml",
+    "-q",
+    "--tb=short",
+    "tests/evals/test_calculator.py::TestCalculator::test_division"
+  ],
+  "cwd": "/Users/zxc/deepagents/deepagents/my_agent_demo",
+  "env": {
+    "BETTER_HARNESS_VARIANT_FILE": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/variants/baseline.json",
+    "LANGSMITH_TEST_SUITE": "better-harness-demo-agent-harness",
+    "PYTHONPATH": "/Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/_runtime:/Users/zxc/deepagents/deepagents/examples/better-harness:/Users/zxc/deepagents/deepagents/my_agent_demo"
+  },
+  "shell": "uv run --project /Users/zxc/deepagents/deepagents/my_agent_demo --group test pytest -p better_harness_plugin --evals-report-file /Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division/summary.json --junitxml /Users/zxc/deepagents/deepagents/my_agent_demo/runs/demo-broken/history/private/holdout/baseline/cases/tests-evals-test-calculator-py--TestCalculator--test-division/junit.xml -q --tb=short tests/evals/test_calculator.py::TestCalculator::test_division"
+}

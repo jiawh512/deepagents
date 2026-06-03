@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="3.118" timestamp="2026-06-02T10:53:24.706724+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_107" name="test_task_107" time="2.831"><failure message="openai.NotFoundError: Error code: 404 - {'error': {'message': 'Not found the model kimi-2.6 or Permission denied', 'type': 'resource_not_found_error'}}&#10;During task with name 'model' and id '9995ce79-9886-9cf6-6a4e-88564e9c3a29'">tests/evals/test_task_107.py:7: in test_task_107
+    score, passed, total = run_task_eval("107")
+                           ^^^^^^^^^^^^^^^^^^^^
+conftest.py:162: in run_task_eval
+    result = agent.invoke({"messages": prompt})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:3880: in invoke
+    for chunk in self.stream(
+.venv/lib/python3.14/site-packages/langgraph/pregel/main.py:2936: in stream
+    for _ in runner.tick(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_runner.py:207: in tick
+    run_with_retry(
+.venv/lib/python3.14/site-packages/langgraph/pregel/_retry.py:585: in run_with_retry
+    return task.proc.invoke(task.input, config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:684: in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langgraph/_internal/_runnable.py:426: in invoke
+    ret = self.func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1333: in model_node
+    result = wrap_model_call_handler(request, _execute_model_sync)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/middleware/todo.py:256: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/filesystem.py:1667: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/subagents.py:761: in wrap_model_call
+    return handler(request.override(system_message=new_system_message))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:296: in composed
+    outer_result = outer(request, inner_handler)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+../../libs/deepagents/deepagents/middleware/summarization.py:965: in wrap_model_call
+    return handler(request.override(messages=truncated_messages))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:286: in inner_handler
+    inner_result = inner(req, handler)
+                   ^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_anthropic/middleware/prompt_caching.py:165: in wrap_model_call
+    return handler(request)
+           ^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain/agents/factory.py:1302: in _execute_model_sync
+    output = model_.invoke(messages)
+             ^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/runnables/base.py:5881: in invoke
+    return self.bound.invoke(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:474: in invoke
+    self.generate_prompt(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1823: in generate_prompt
+    return self.generate(prompt_messages, stop=stop, callbacks=callbacks, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1630: in generate
+    self._generate_with_cache(
+.venv/lib/python3.14/site-packages/langchain_core/language_models/chat_models.py:1970: in _generate_with_cache
+    result = self._generate(
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1667: in _generate
+    _handle_openai_api_error(e)
+.venv/lib/python3.14/site-packages/langchain_openai/chat_models/base.py:1662: in _generate
+    raw_response = self.client.with_raw_response.create(**payload)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_legacy_response.py:367: in wrapped
+    return cast(LegacyAPIResponse[R], func(*args, **kwargs))
+                                      ^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_utils/_utils.py:298: in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/resources/chat/completions/completions.py:1215: in create
+    return self._post(
+.venv/lib/python3.14/site-packages/openai/_base_client.py:1332: in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv/lib/python3.14/site-packages/openai/_base_client.py:1105: in request
+    raise self._make_status_error_from_response(err.response) from None
+E   openai.NotFoundError: Error code: 404 - {'error': {'message': 'Not found the model kimi-2.6 or Permission denied', 'type': 'resource_not_found_error'}}
+E   During task with name 'model' and id '9995ce79-9886-9cf6-6a4e-88564e9c3a29'</failure></testcase></testsuite></testsuites>

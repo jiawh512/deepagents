@@ -1,0 +1,28 @@
+{
+  "argv": [
+    "uv",
+    "run",
+    "--project",
+    "/Users/zxc/deepagents/deepagents/workspace_bench_demo/workspace_bench_agent",
+    "--group",
+    "test",
+    "pytest",
+    "-p",
+    "better_harness_plugin",
+    "--evals-report-file",
+    "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108/summary.json",
+    "--junitxml",
+    "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108/junit.xml",
+    "-q",
+    "--tb=short",
+    "-s",
+    "tests/evals/test_task_108.py::test_task_108"
+  ],
+  "cwd": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/workspace_bench_agent",
+  "env": {
+    "BETTER_HARNESS_VARIANT_FILE": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/variants/baseline.json",
+    "LANGSMITH_TEST_SUITE": "better-harness-workspace-bench-5tasks",
+    "PYTHONPATH": "/Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/_runtime:/Users/zxc/deepagents/deepagents/examples/better-harness:/Users/zxc/deepagents/deepagents/workspace_bench_demo/workspace_bench_agent:/Users/zxc/deepagents/deepagents/workspace_bench_demo"
+  },
+  "shell": "uv run --project /Users/zxc/deepagents/deepagents/workspace_bench_demo/workspace_bench_agent --group test pytest -p better_harness_plugin --evals-report-file /Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108/summary.json --junitxml /Users/zxc/deepagents/deepagents/workspace_bench_demo/runs/workspace-bench-5tasks-20260602T073109Z/history/private/holdout/baseline/cases/tests-evals-test-task-108-py--test-task-108/junit.xml -q --tb=short -s tests/evals/test_task_108.py::test_task_108"
+}

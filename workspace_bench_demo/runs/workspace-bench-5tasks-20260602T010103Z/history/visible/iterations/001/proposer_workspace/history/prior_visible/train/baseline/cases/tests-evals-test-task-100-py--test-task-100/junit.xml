@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="179.881" timestamp="2026-06-02T09:01:04.097631+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_100" name="test_task_100" time="179.871" /></testsuite></testsuites>

@@ -1,0 +1,177 @@
+{
+  "cat_region_sales": {
+    "Central": {
+      "Furniture": 163797.1638,
+      "Office Supplies": 167026.415,
+      "Technology": 170416.312
+    },
+    "East": {
+      "Furniture": 208291.204,
+      "Office Supplies": 205516.055,
+      "Technology": 264973.981
+    },
+    "South": {
+      "Furniture": 117298.684,
+      "Office Supplies": 125651.313,
+      "Technology": 148771.908
+    },
+    "West": {
+      "Furniture": 252612.7435,
+      "Office Supplies": 220853.249,
+      "Technology": 251991.832
+    }
+  },
+  "cat_region_profit": {
+    "Central": {
+      "Furniture": -2871.0494,
+      "Office Supplies": 8879.979899999998,
+      "Technology": 33697.432
+    },
+    "East": {
+      "Furniture": 3046.1658,
+      "Office Supplies": 41014.5791,
+      "Technology": 47462.0351
+    },
+    "South": {
+      "Furniture": 6771.2061,
+      "Office Supplies": 19986.3928,
+      "Technology": 19991.8314
+    },
+    "West": {
+      "Furniture": 11504.9503,
+      "Office Supplies": 52609.849,
+      "Technology": 44303.6496
+    }
+  },
+  "cat_region_orders": {
+    "Central": {
+      "Furniture": 403,
+      "Office Supplies": 880,
+      "Technology": 356
+    },
+    "East": {
+      "Furniture": 488,
+      "Office Supplies": 1074,
+      "Technology": 443
+    },
+    "South": {
+      "Furniture": 278,
+      "Office Supplies": 619,
+      "Technology": 255
+    },
+    "West": {
+      "Furniture": 595,
+      "Office Supplies": 1169,
+      "Technology": 490
+    }
+  },
+  "cat_segment_sales": {
+    "Consumer": {
+      "Furniture": 391049.312,
+      "Office Supplies": 363952.136,
+      "Technology": 406399.897
+    },
+    "Corporate": {
+      "Furniture": 229019.7858,
+      "Office Supplies": 230676.462,
+      "Technology": 246450.119
+    },
+    "Home Office": {
+      "Furniture": 121930.6975,
+      "Office Supplies": 124418.434,
+      "Technology": 183304.017
+    }
+  },
+  "cat_segment_profit": {
+    "Consumer": {
+      "Furniture": 6991.078600000001,
+      "Office Supplies": 56330.320999999996,
+      "Technology": 70797.8096
+    },
+    "Corporate": {
+      "Furniture": 7584.8158,
+      "Office Supplies": 40227.3202,
+      "Technology": 44166.998
+    },
+    "Home Office": {
+      "Furniture": 3875.3784,
+      "Office Supplies": 25933.1596,
+      "Technology": 30490.1405
+    }
+  },
+  "cat_segment_orders": {
+    "Consumer": {
+      "Furniture": 917,
+      "Office Supplies": 1922,
+      "Technology": 809
+    },
+    "Corporate": {
+      "Furniture": 540,
+      "Office Supplies": 1142,
+      "Technology": 454
+    },
+    "Home Office": {
+      "Furniture": 307,
+      "Office Supplies": 678,
+      "Technology": 281
+    }
+  },
+  "category_margins": [
+    {
+      "Category": "Technology",
+      "Total_Sales": 836154.033,
+      "Total_Profit": 145454.9481,
+      "Order_Count": 1544,
+      "Profit_Margin": 17.4
+    },
+    {
+      "Category": "Office Supplies",
+      "Total_Sales": 719047.032,
+      "Total_Profit": 122490.8008,
+      "Order_Count": 3742,
+      "Profit_Margin": 17.04
+    },
+    {
+      "Category": "Furniture",
+      "Total_Sales": 741999.7953,
+      "Total_Profit": 18451.2728,
+      "Order_Count": 1764,
+      "Profit_Margin": 2.49
+    }
+  ],
+  "highest_margin": {
+    "category": "Technology",
+    "margin": 17.4
+  },
+  "lowest_margin": {
+    "category": "Furniture",
+    "margin": 2.49
+  },
+  "discount_50plus": [
+    {
+      "Category": "Furniture",
+      "Order_Count": 188,
+      "Total_Sales": 30087.552,
+      "Total_Profit": -22710.7936,
+      "Avg_Discount": 58.12
+    },
+    {
+      "Category": "Office Supplies",
+      "Order_Count": 573,
+      "Total_Sales": 39523.147,
+      "Total_Profit": -47140.1376,
+      "Avg_Discount": 74.41
+    },
+    {
+      "Category": "Technology",
+      "Order_Count": 33,
+      "Total_Sales": 53536.579,
+      "Total_Profit": -27214.5482,
+      "Avg_Discount": 63.14
+    }
+  ],
+  "discount_50plus_total_sales": 123147.28,
+  "discount_50plus_total_profit": -97065.48,
+  "discount_50plus_profitable": 0,
+  "discount_50plus_loss": 922
+}

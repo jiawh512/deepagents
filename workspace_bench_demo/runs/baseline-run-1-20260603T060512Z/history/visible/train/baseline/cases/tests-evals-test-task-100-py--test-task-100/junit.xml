@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.056" timestamp="2026-06-03T14:05:13.653501+08:00" hostname="jiawen12deMac-mini.local"><testcase classname="tests.evals.test_task_100" name="test_task_100" time="0.000"><failure message="NameError: name 'logger' is not defined">tests/evals/test_task_100.py:7: in test_task_100
+    score, passed, total = run_task_eval("100")
+                           ^^^^^^^^^^^^^^^^^^^^
+conftest.py:157: in run_task_eval
+    logger.info(
+    ^^^^^^
+E   NameError: name 'logger' is not defined</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,26 @@
+{
+  "holdout": [
+    {
+      "case_id": "tests/evals/test_task_107.py::test_task_107",
+      "stratum": "workspace_bench"
+    },
+    {
+      "case_id": "tests/evals/test_task_108.py::test_task_108",
+      "stratum": "workspace_bench"
+    }
+  ],
+  "train": [
+    {
+      "case_id": "tests/evals/test_task_100.py::test_task_100",
+      "stratum": "workspace_bench"
+    },
+    {
+      "case_id": "tests/evals/test_task_102.py::test_task_102",
+      "stratum": "workspace_bench"
+    },
+    {
+      "case_id": "tests/evals/test_task_115.py::test_task_115",
+      "stratum": "workspace_bench"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "middleware_registration": {
+    "file": "current/graph.py",
+    "kind": "workspace_file",
+    "target": "graph.py"
+  },
+  "prompt": {
+    "file": "current/prompt.txt",
+    "kind": "module_attr",
+    "target": "workspace_bench_agent.graph:BASE_PROMPT"
+  },
+  "tools": {
+    "file": "current/tools.py",
+    "kind": "workspace_file",
+    "target": "tools.py"
+  }
+}
